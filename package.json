@@ -9,7 +9,11 @@
   },
   "type": "module",
   "bajo": {
-    "type": "plugin"
+    "type": "plugin",
+    "alias": "wbsi",
+    "dependencies": [
+      "waibu-mpa"
+    ]
   },
   "repository": {
     "type": "git",

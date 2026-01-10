@@ -13,9 +13,6 @@ async function factory (pkgName) {
    * @class
    */
   class WaibuBootstrapIcons extends this.app.pluginClass.base {
-    static alias = 'wbsi'
-    static dependencies = ['waibu-mpa']
-
     constructor () {
       super(pkgName, me.app)
       this.config = {
