@@ -12,7 +12,7 @@ async function factory (pkgName) {
    *
    * @class
    */
-  class WaibuBootstrapIcons extends this.app.pluginClass.base {
+  class WaibuBootstrapIcons extends this.app.baseClass.Base {
     constructor () {
       super(pkgName, me.app)
       this.config = {
