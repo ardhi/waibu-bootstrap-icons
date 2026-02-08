@@ -344,7 +344,7 @@ const mapping = {
   zoomOut: ''
 }
 
-function iconset (ctx) {
+function iconset () {
   return {
     name: 'bootstrap-icons',
     css: 'waibuBootstrapIcons.virtual:/bsi/font/bootstrap-icons.min.css',
