@@ -3,6 +3,7 @@
 ## 2026-02-09
 
 - [2.2.0] Start using simplified ```webAppCtx```
+- [2.3.0] Add ```anchor``` and ```navigation``` icons
 
 ## 2026-01-01
 

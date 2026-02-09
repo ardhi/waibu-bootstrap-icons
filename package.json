@@ -1,6 +1,6 @@
 {
   "name": "waibu-bootstrap-icons",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Bootstrap Icons suport for Waibu MPA",
   "main": "index.js",
   "scripts": {
