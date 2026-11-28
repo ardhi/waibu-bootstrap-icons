@@ -171,6 +171,7 @@ const mapping = {
   house: '',
   image: '',
   infinity: '',
+  intersect: '',
   italic: 'type-italic',
   journal: '',
   justify: 'justify',
