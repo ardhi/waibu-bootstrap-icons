@@ -1,5 +1,10 @@
 # Changes
 
+## 2026-12-02
+
+- [2.5.0] Upgrade to `bootstrap-icons@1.13.2`
+- [2.5.0] Add support for new icon `images`
+
 ## 2026-11-28
 
 - [2.4.0] Add support for new icon `intersect`

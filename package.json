@@ -1,6 +1,6 @@
 {
   "name": "waibu-bootstrap-icons",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "description": "Bootstrap Icons suport for Waibu MPA",
   "main": "index.js",
   "scripts": {
@@ -37,7 +37,7 @@
   },
   "homepage": "https://github.com/ardhi/waibu-bootstrap-icons#readme",
   "dependencies": {
-    "bootstrap-icons": "^1.13.1"
+    "bootstrap-icons": "^1.13.2"
   },
   "devDependencies": {
     "clean-jsdoc-theme": "^4.3.0",

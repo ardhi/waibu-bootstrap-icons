@@ -170,6 +170,7 @@ const mapping = {
   hourglass: '',
   house: '',
   image: '',
+  images: '',
   infinity: '',
   intersect: '',
   italic: 'type-italic',
