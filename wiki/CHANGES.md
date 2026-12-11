@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-12
+
+- [2.6.0] Add some new icons
+
 ## 2026-12-02
 
 - [2.5.0] Upgrade to `bootstrap-icons@1.13.2`
