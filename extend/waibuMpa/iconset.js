@@ -353,7 +353,10 @@ const mapping = {
 function iconset () {
   return {
     name: 'bootstrap-icons',
-    css: 'waibuBootstrapIcons.virtual:/bsi/font/bootstrap-icons.min.css',
+    css: [
+      'waibuBootstrapIcons.virtual:/bsi/font/bootstrap-icons.min.css',
+      'waibuBootstrapIcons.asset:/css/iconset.css'
+    ],
     prefix: 'bi-',
     mapping
   }

@@ -1,0 +1,11 @@
+.sidebar [class^=bi-] {
+  font-size: 1.5rem;
+}
+
+.sidebar [class^=ph-]::before {
+  vertical-align: -0.375em;
+}
+
+.sidebar .nav-item.dropdown > a {
+  width:calc(100% - 0.5rem);
+}
